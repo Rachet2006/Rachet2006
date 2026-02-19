@@ -2,7 +2,7 @@
 # Rishit Jain
 
 Second-year CS undergrad at DJSCE (Mumbai) working at the intersection of
-quantitative finance and machine learning — with a focus on Indian equity markets.
+quantitative finance and machine learning with a focus on Indian equity markets.
 
 ## What I build
 - **Regime models** — HMM-based market state classifiers using volatility surfaces and futures signals
